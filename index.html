@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Creators Cube</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+<script src="https://cdn.jsdelivr.net/npm/canvas-confetti@1.6.0/dist/confetti.browser.min.js"></script>
+</head>
+<body>
+
+<!-- HERO / EXPLORE -->
+<section id="hero" class="hero">
+  <div class="hero-overlay"></div>
+  <div class="hero-content">
+    <h1>Creators Cube</h1>
+    <p>Find creators that match your vibe</p>
+    <button id="exploreBtn" class="explore-btn">Explore</button>
+  </div>
+</section>
+
+<!-- VIBES / CATEGORIES -->
+<section id="vibes" class="vibes-section">
+  <h2>Select Your Vibe</h2>
+  <div class="vibe-grid">
+    <div class="vibe-card" data-category="Food">
+      <img src="images/f1.jpg">
+      <span>Food</span>
+    </div>
+    <div class="vibe-card" data-category="Travel">
+      <img src="images/f2.jpg">
+      <span>Travel</span>
+    </div>
+    <div class="vibe-card" data-category="Fashion">
+      <img src="images/f4.avif">
+      <span>Fashion</span>
+    </div>
+    <div class="vibe-card" data-category="Tech">
+      <img src="images/f5.jpg">
+      <span>Tech</span>
+    </div>
+    <div class="vibe-card" data-category="Fitness">
+      <img src="images/f3.jpg">
+      <span>Fitness</span>
+    </div>
+    <div class="vibe-card" data-category="Music">
+      <img src="images/f6.jpg">
+      <span>Music</span>
+    </div>
+  </div>
+</section>
+
+<!-- INFLUENCER CARDS -->
+<section id="cardsSection" class="cards-section">
+  <h2 id="cardsTitle">Creators</h2>
+  <div id="cardsContainer" class="cards-container"></div>
+</section>
+
+<!-- BACKDROP -->
+<div id="backdrop" class="backdrop"></div>
+
+<div id="sheet" class="bottom-sheet">
+  <div class="handle"></div>
+
+  <h2 id="sheetName"></h2>
+
+  <div id="sheetMatch" class="match-pill"></div>
+
+  <div id="sheetTags" class="tags"></div>
+
+  <div id="sheetStats" class="stats"></div>
+
+  <p id="sheetDesc"></p>
+
+  <div class="gallery" id="gallery"></div>
+
+  <button id="connectBtn" class="connect-btn">Connect</button>
+</div>
+
+
+<script src="script.js"></script>
+</body>
+</html>
